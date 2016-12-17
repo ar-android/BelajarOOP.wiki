@@ -61,4 +61,4 @@ public static void showMessage(String message){
 }
 ```
 
-Dari code diatas yang dimaksud dengan `modifier` adalah `public`, type return adalah `void`, name adalah `showMessage` dana parameter adalah `(String message)`.
+Dari code diatas yang dimaksud dengan `modifier` adalah `public`, type return adalah `void`, name adalah `showMessage` dan parameter adalah `(String message)`.
