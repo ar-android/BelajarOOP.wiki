@@ -45,14 +45,10 @@ https://docs.oracle.com/javase/tutorial/java/javaOO/accesscontrol.html
 
 ##4. Method
 Method adalah tempat dimana kita melakukan proses pengolahan data. Nah dalam membuat method ini setidaknya ada 4 hal yang perlu di perhatikan.
-- modifier
-Hak akses dari sebuah method itu sendiri.
-- type return
-Adalah hasil dari sebuah method itu sendiri.
-- name
-Yaitu nama dari sebuah method yang kita buat
-- parameter
-Adalah variabel yang ada dalam sebuah method
+- **modifier** adalah Hak akses dari sebuah method itu sendiri.
+- **type return** adalah hasil dari sebuah method itu sendiri.
+- **name** => adalah nama dari sebuah method yang kita buat
+- **parameter** => adalah variabel yang ada dalam sebuah method
 
 Berikut ini adalah contoh dari method
 ```java
