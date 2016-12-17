@@ -1,2 +1,14 @@
 Selamat datang di penjelasan BelajarOOP Java
 
+Java adalah sebuah bahasa pemeogramman yang di kembangkan untuk pemrogramman berebasi object. Nah untuk dapat menggunakan java dengan baik kita perlu mempelajari OOP ( Object Oriented Programming ).
+
+# Dasar - dasar Java
+Sebelum kita mulai mempelajari OOP kita perlu tau beberapa hal yang basic untuk memudahkan kita nantinya dalam mempelajari OOP ini. Nah berikut ini hal - hal pertama yang perlu kita kethui dalam persiapan kita untuk belajar OOP java.
+
+##1. Object
+Nah karna kita akkan belajar OOP dimana semua yang di olah nantinya adalah object maka yang pertama kita akan belajar mengenai apa yang di maksud dengan object. Nah Object ini dalam java adalah class. Object itu memiliki sifat, memiliki attribute berupa fungsi - fungsi. Beriut ini cara membuat sebuah object
+
+```java
+class Orang{
+}
+```
