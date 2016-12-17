@@ -1,5 +1,3 @@
-Selamat datang di penjelasan BelajarOOP Java
-
 Java adalah sebuah bahasa pemeogramman yang di kembangkan untuk pemrogramman berebasi object. Nah untuk dapat menggunakan java dengan baik kita perlu mempelajari OOP ( Object Oriented Programming ).
 
 # Dasar - dasar Java
