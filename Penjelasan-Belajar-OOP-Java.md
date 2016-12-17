@@ -29,3 +29,36 @@ Orang valOrang;
 // Variabel dari object dengan nilai
 Orang valOrang = new Orang();
 ```
+
+##3. Modifier
+Modifier ini adalah sebuah hak akses dari sebuah object, method atau variabel. Dengan modifier ini kita akan dapat mengatur akses dari sebuah variabel, method atau object yang akan kita olah nantinya. Berikut ini adalah contohnya :
+
+```java
+public class Main {
+    public static void main(String[] args) {
+    }
+}
+```
+Diatas yang di maksud denga modifier adalah public. Nah fungsi dari modifier public ini adalah sebuah class, object, method atau variable bisa di akses secara utuh atau secara keseluruhan bisa dari luar package dan luar class.  Nah untuk penjelasan modifier yang lain silahkan buka disini :
+
+https://docs.oracle.com/javase/tutorial/java/javaOO/accesscontrol.html
+
+##4. Method
+Method adalah tempat dimana kita melakukan proses pengolahan data. Nah dalam membuat method ini setidaknya ada 4 hal yang perlu di perhatikan.
+- modifier
+Hak akses dari sebuah method itu sendiri.
+- type return
+Adalah hasil dari sebuah method itu sendiri.
+- name
+Yaitu nama dari sebuah method yang kita buat
+- parameter
+Adalah variabel yang ada dalam sebuah method
+
+Berikut ini adalah contoh dari method
+```java
+public static void showMessage(String message){
+        System.out.println(message);
+}
+```
+
+Dari code diatas yang dimaksud dengan `modifier` adalah `public`, type return adalah `void`, name adalah `showMessage` dana parameter adalah `(String message)`.
