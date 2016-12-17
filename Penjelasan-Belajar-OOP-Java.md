@@ -12,3 +12,6 @@ Nah karna kita akkan belajar OOP dimana semua yang di olah nantinya adalah objec
 class Orang{
 }
 ```
+
+##2. Type Data
+Dalam programming itu semua yang dilakukan adalah pengolahan data, untuk itu kita perlu tau type data itu apa. Type data adalah jenis sebuah data apakah itu dia angka atau huruf dengan fungsi yang berbeda - beda di setiap type datanya. Kenapa type data itu ada banyak dan bermacam - macam? Itu karena agar kita lebih mudah di dalam mengolah nya. Sebagai contoh unutk ada type data char dimana fungsinya adalah untuk 
