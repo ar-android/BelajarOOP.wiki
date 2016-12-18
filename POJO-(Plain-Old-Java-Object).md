@@ -37,3 +37,67 @@ class Orang{
 }
 ```
 Pada getter ini setiap method selalu mereturn atau memiliki nilai kembalian dengan type data variabelnya.
+
+#Contoh Penggunaan POJO
+POJO ini sendiri saya lebih sering gunakan sebagai model dari data yang akan saya olah. Nah kali ini coba kita buat sebuah contoh pengguaan dari pojo ini.
+
+Pertama kita buat class POJO nya :
+```java
+class User{
+   private String first_name;
+   private String last_name;
+   private String email;
+   private String password;
+
+   public void setFirst_name(String first_name){
+      this.first_name = first_name;
+   }
+
+   public void setLast_name(String last_name){
+      this.last_name = last_name;
+   }
+
+   public void setEmail(String email){
+      this.email = email;
+   }
+
+   public void setPassword(String password){
+      this.password = passowrd;
+   }
+
+   public String getFirst_name(){
+      return first_name;
+   }
+
+   public String getLast_name(){
+      return last_name;
+   }
+
+   public String getEmail(){
+      return email;
+   }
+
+   public String getPassword(){
+      return password;
+   }
+}
+```
+
+Nah sekarang penggunaanya seperti ini.
+
+```java
+class Main{
+   public static void main(String[] args){
+      User user = new User();
+      user.setFirst_name("Ahmad");
+      user.setLast_name("Rosid");
+      user.setEmail("ocittwo@gmail.com");
+      user.setPassword("admin123");
+
+      String data_user = "Nama : " + user.getFirst_name + " " + user.getLast_name() + "\n" +
+                         "Email : " + user.getEmail() + "\n" +
+                         "Password : " + user.getPassowrd();
+      System.out.println(data_user);
+   }
+}
+```
