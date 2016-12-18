@@ -67,22 +67,28 @@ class Orang{
     }
 }
 ```
-Diatas adalah contoh pembuatan parameter secara default, Berikut ini adalah contoh pembuatan contructor dengan parameter.
+Diatas adalah contoh pembuatan constructor secara default, Berikut ini adalah contoh pembuatan contructor dengan parameter.
 ```java
 class Orang{
+
     public Orang(String nama, int umur){
     }
+
 }
 ```
 Dan berikut ini contoh constructor yang lebih dari satu.
 ```java
 class Orang{
+
     public Orang(){
     }
+
     public Orang(String nama){
     }
+
     public Orang(String nama, int umur){
     }
+
 }
 ```
 .
