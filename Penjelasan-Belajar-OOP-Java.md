@@ -60,7 +60,7 @@ public static void showMessage(String message){
 Dari code diatas yang dimaksud dengan `modifier` adalah `public`, type return adalah `void`, name adalah `showMessage` dan parameter adalah `(String message)`.
 
 ##5. Constructor
-Constructor adalah fungsi atau method yang akan di panggil pada saat sebuah object dibuat. Dengan constructor ini kita bisa membuat atau memberikan parameter. Berikut ini contoh pembuatan contructor.
+Constructor adalah fungsi atau method yang akan di panggil pada saat sebuah object dibuat.  Dengan constructor ini kita bisa membuat atau memberikan parameter. Berbeda dengan method constructor ini tidak memiliki return atau nilai kembalian dan hanya ada satu dalam sebuah class, jika ingin membuatnya lebih dari satu maka buat dengan paramter yang berbeda di setiap constructor nya. Nah dalam pembuatan contructor ini nama methodnya harus sama dengan nama class tersebut. Berikut ini contoh pembuatan contructor.
 ```java
 class Orang{
     public Orang(){
@@ -74,4 +74,15 @@ class Orang{
     }
 }
 ```
-Nah dalam pembuatan contructor ini nama methodnya harus sama dengan nama class tersebut.
+Dan berikut ini contoh constructor yang lebih dari satu.
+```java
+class Orang{
+    public Orang(){
+    }
+    public Orang(String nama){
+    }
+    public Orang(String nama, int umur){
+    }
+}
+```
+.
