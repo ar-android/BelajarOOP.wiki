@@ -1,4 +1,4 @@
-Java adalah sebuah bahasa pemeogramman yang di kembangkan untuk pemrogramman berebasis object. Nah untuk dapat menggunakan java dengan baik kita perlu mempelajari OOP ( Object Oriented Programming ).
+Java adalah sebuah bahasa pemrogramman yang di kembangkan untuk pemrogramman berebasis object. Nah untuk dapat menggunakan java dengan baik kita perlu mempelajari OOP ( Object Oriented Programming ).
 
 Sebelum kita mulai mempelajari OOP kita perlu tau beberapa hal yang basic untuk memudahkan kita nantinya dalam mempelajari OOP ini. Nah berikut ini hal - hal pertama yang perlu kita kethui dalam persiapan kita untuk belajar OOP java.
 
