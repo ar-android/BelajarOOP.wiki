@@ -94,7 +94,7 @@ class Main{
       user.setEmail("ocittwo@gmail.com");
       user.setPassword("admin123");
 
-      String data_user = "Nama : " + user.getFirst_name + " " + user.getLast_name() + "\n" +
+      String data_user = "Nama : " + user.getFirst_name() + " " + user.getLast_name() + "\n" +
                          "Email : " + user.getEmail() + "\n" +
                          "Password : " + user.getPassowrd();
       System.out.println(data_user);
