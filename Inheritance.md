@@ -1,4 +1,4 @@
-#Inheritance
+
 Inheritance adalah salah satu fitur dari OOP yang berfungsi sebagai penurunan class. Dengan inheritance ini memungkinkan kita agar tidak menulis ulang code dengan fungsi yang sama.
 
 ##Contoh Inheritance
