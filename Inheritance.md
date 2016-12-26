@@ -32,7 +32,10 @@ class Mobil extends BaseKendaraan{
    public int roda;
 
    public void onCreate(){
+      this.nama_mobil = "Ferary";
+      this.roda = 4;
       setWarna("Merah");
       setNo_plat("AB 5122 EA");
+      setKecepatan(1200);
    }
 ```
