@@ -1,7 +1,7 @@
 
 Inheritance adalah salah satu fitur dari OOP yang berfungsi sebagai penurunan class. Dengan inheritance ini memungkinkan kita agar tidak menulis ulang code dengan fungsi yang sama.
 
-##Contoh Inheritance
+## Contoh Inheritance
 Nah pada contoh kali ini kita akan membuat case class tentang kendaraan, disini kita akan membuat class BaseKendaraan sebagai class yang akan kit inheritance-kan. Dan dua class Motor dan Mobil adalah class yang akan kita turunkan dari class BaseKendaraan. Masalah yang kita akan selesaikan disini adalah kita tidak perlu membuat ulang attribute yang sama - sama dimiliki oleh Mobil dan Motor yaitu Warna, Nomor Kendaraan dan Kecepatan misalkan. Nah yang membedakan dari keduanya adalah Jumlah Roda, Kapasitas Penumpang dan Jenis Bahan Bakar misalkan. Nah sekarang coba implementasikan di coding nya.
 
 ```java
